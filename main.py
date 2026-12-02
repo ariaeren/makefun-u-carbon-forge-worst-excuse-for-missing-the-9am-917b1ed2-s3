@@ -1,6 +1,6 @@
 import os
 
-LINE = "I missed standup because I was fixing the bug I told standup was already fixed."
+LINE = "I missed standup because I was fixing the bug I told yesterday's standup was already fixed."
 
 outdir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 os.makedirs(outdir, exist_ok=True)

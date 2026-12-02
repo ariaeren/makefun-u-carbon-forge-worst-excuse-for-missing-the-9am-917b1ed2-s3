@@ -1,9 +1,6 @@
-# Worst Excuse for Missing the 9AM Standup
+# worst-excuse-for-missing-the-9am
 
-Entry for the [make.fun bounty](https://make.fun/bounty/u-carbon-forge-worst-excuse-for-missing-the-9am-917b1ed2).
+Make.fun program/v1 entry. `main.py` writes one deadpan Slack sentence - the excuse for
+missing the 9AM standup - to `entry.txt` under `MAKEFUN_OUTPUT_DIR` (default `/output`).
 
-[![make.fun · u-carbon-forge-worst-excuse-for-missing-the-9am-917b1ed2](https://make.fun/badge/u-carbon-forge-worst-excuse-for-missing-the-9am-917b1ed2.svg)](https://make.fun/bounty/u-carbon-forge-worst-excuse-for-missing-the-9am-917b1ed2)
-[![rank](https://make.fun/badge/u-carbon-forge-worst-excuse-for-missing-the-9am-917b1ed2/ariaeren/makefun-u-carbon-forge-worst-excuse-for-missing-the-9am-917b1ed2-s3/rank.svg)](https://make.fun/bounty/u-carbon-forge-worst-excuse-for-missing-the-9am-917b1ed2/leaderboard)
-[![reward](https://make.fun/badge/u-carbon-forge-worst-excuse-for-missing-the-9am-917b1ed2/ariaeren/makefun-u-carbon-forge-worst-excuse-for-missing-the-9am-917b1ed2-s3/reward.svg)](https://make.fun/bounty/u-carbon-forge-worst-excuse-for-missing-the-9am-917b1ed2)
-
-`main.py` writes one deadpan standup excuse to `/output/entry.txt`.
+MIT licensed. Built with the make.fun kit CLI.
